@@ -82,19 +82,19 @@ msgstr "Trình độ cao"
 
 #: locale/tmp-html/tabby-ssh/src/components/sshProfileSettings.component.html:90
 msgid "Agent"
-msgstr "Đại lý"
+msgstr "SSH agent"
 
 #: locale/tmp-html/tabby-ssh/src/components/sshProfileSettings.component.html:134
 msgid "Agent forwarding"
-msgstr "Chuyển tiếp đại lý"
+msgstr "Chuyển tiếp SSH agent"
 
 #: locale/tmp-html/tabby-ssh/src/components/sshSettingsTab.component.html:35
 msgid "Agent pipe path"
-msgstr "Đường ống đại lý"
+msgstr "Đường dẫn named pipe của SSH agent"
 
 #: locale/tmp-html/tabby-ssh/src/components/sshSettingsTab.component.html:24
 msgid "Agent type"
-msgstr "Loại đại lý"
+msgstr "Loại SSH agent"
 
 #: locale/tmp-html/tabby-terminal/src/components/terminalSettingsTab.component.html:169
 msgid "Allows opening .bat files in tabs, but breaks some shells"
@@ -102,7 +102,7 @@ msgstr "Cho phép mở tệp .bat trong tab, nhưng phá vỡ một số shell"
 
 #: locale/tmp-html/tabby-settings/src/components/settingsTab.component.html:60
 msgid "Allows quickly opening a terminal in the selected folder"
-msgstr "Cho phép mở nhanh một thiết bị đầu cuối trong thư mục đã chọn"
+msgstr "Cho phép mở nhanh terminal trong thư mục đã chọn"
 
 #: locale/tmp-html/tabby-core/src/components/welcomeTab.component.html:25
 #: locale/tmp-html/tabby-terminal/src/components/colorSchemeSettingsTab.component.html:11
@@ -112,7 +112,7 @@ msgstr "Luôn tối"
 #: locale/tmp-html/tabby-core/src/components/welcomeTab.component.html:27
 #: locale/tmp-html/tabby-terminal/src/components/colorSchemeSettingsTab.component.html:13
 msgid "Always light"
-msgstr "Luôn nhẹ nhàng"
+msgstr "Luôn dùng chế độ sáng"
 
 #: locale/tmp-html/tabby-terminal/src/components/appearanceSettingsTab.component.html:2
 #: tabby-terminal/src/settings.ts:14
@@ -231,7 +231,7 @@ msgstr "Đáy"
 
 #: locale/tmp-html/tabby-terminal/src/components/terminalSettingsTab.component.html:109
 msgid "Bracketed paste (requires shell support)"
-msgstr "Dán khung (yêu cầu hỗ trợ vỏ)"
+msgstr "Bracketed paste (cần shell hỗ trợ)"
 
 #: tabby-terminal/src/services/multifocus.service.ts:19
 msgid "Broadcast mode. Click anywhere to cancel."
@@ -291,11 +291,11 @@ msgstr "Xóa hồ sơ gần đây"
 
 #: tabby-terminal/src/hotkeys.ts:50
 msgid "Clear terminal"
-msgstr "Xóa thiết bị đầu cuối"
+msgstr "Xóa nội dung terminal"
 
 #: locale/tmp-html/tabby-settings/src/components/editProfileModal.component.html:58
 msgid "Clear terminal after connection"
-msgstr "Xóa thiết bị đầu cuối sau khi kết nối"
+msgstr "Xóa nội dung terminal sau khi kết nối"
 
 #: locale/tmp-html/tabby-terminal/src/components/terminalSettingsTab.component.html:94
 msgid "Clipboard"
@@ -545,7 +545,7 @@ msgstr ""
 
 #: locale/tmp-html/tabby-settings/src/components/profilesSettingsTab.component.html:8
 msgid "Default profile for new tabs"
-msgstr "Cấu hình mặc định cho tab mới"
+msgstr "Hồ sơ mặc định cho tab mới"
 
 #: locale/tmp-html/tabby-settings/src/components/editProfileGroupModal.component.html:16
 msgid "Default profile group settings"
@@ -648,7 +648,7 @@ msgstr "Vô hiệu hóa khả năng tăng tốc GPU"
 
 #: locale/tmp-html/tabby-plugin-manager/src/components/pluginsSettingsTab.component.html:50
 msgid "Disabled"
-msgstr "Tàn tật"
+msgstr "Đã tắt"
 
 #: locale/tmp-html/tabby-ssh/src/components/hostKeyPromptModal.component.html:26
 #: tabby-ssh/src/components/sshTab.component.ts:200
@@ -678,7 +678,7 @@ msgstr "Hiển thị trên"
 
 #: tabby-core/src/components/transfersMenu.component.ts:50
 msgid "Do not abort"
-msgstr "Đừng phá thai"
+msgstr "Tiếp tục truyền tệp"
 
 #: tabby-ssh/src/components/sshTab.component.ts:201
 #: tabby-telnet/src/components/telnetTab.component.ts:84
@@ -696,15 +696,15 @@ msgstr "Dock luôn ở trên cùng"
 
 #: locale/tmp-html/tabby-settings/src/components/windowSettingsTab.component.html:67
 msgid "Dock the terminal"
-msgstr "Gắn thiết bị đầu cuối"
+msgstr "Gắn terminal vào cạnh màn hình"
 
 #: locale/tmp-html/tabby-settings/src/components/windowSettingsTab.component.html:104
 msgid "Docked terminal size"
-msgstr "Kích thước thiết bị đầu cuối được gắn đế"
+msgstr "Kích thước terminal khi gắn vào cạnh màn hình"
 
 #: locale/tmp-html/tabby-settings/src/components/windowSettingsTab.component.html:111
 msgid "Docked terminal space"
-msgstr "Không gian thiết bị đầu cuối được gắn đế"
+msgstr "Không gian dành cho terminal khi gắn vào cạnh màn hình"
 
 #: locale/tmp-html/tabby-settings/src/components/windowSettingsTab.component.html:64
 msgid "Docking"
@@ -737,7 +737,7 @@ msgstr "Nhân bản với tư cách quản trị viên"
 
 #: tabby-core/src/hotkeys.ts:60 tabby-core/src/tabContextMenu.ts:128
 msgid "Duplicate tab"
-msgstr "tab trùng lặp"
+msgstr "Nhân bản tab"
 
 #: locale/tmp-html/tabby-terminal/src/components/colorSchemeSettingsForMode.component.html:6
 msgid "Edit"
@@ -923,7 +923,7 @@ msgstr "Lực lượng LF"
 
 #: locale/tmp-html/tabby-ssh/src/components/sshSettingsTab.component.html:25
 msgid "Forces a specific SSH agent connection type."
-msgstr "Buộc một loại kết nối tác nhân SSH cụ thể."
+msgstr "Buộc sử dụng một loại kết nối SSH agent cụ thể."
 
 #: locale/tmp-html/tabby-ssh/src/components/sshProfileSettings.component.html:105
 msgid "Forget"
@@ -1023,7 +1023,7 @@ msgstr "Ẩn chỉ mục tab"
 
 #: locale/tmp-html/tabby-settings/src/components/windowSettingsTab.component.html:170
 msgid "Hide tab options button"
-msgstr "Nút tùy chọn ẩn tab"
+msgstr "Ẩn nút tùy chọn của tab"
 
 #: locale/tmp-html/tabby-settings/src/components/windowSettingsTab.component.html:118
 msgid "Hide window on focus loss"
@@ -1031,7 +1031,7 @@ msgstr "Ẩn cửa sổ khi mất tiêu điểm"
 
 #: locale/tmp-html/tabby-settings/src/components/windowSettingsTab.component.html:119
 msgid "Hides the docked terminal when you click away."
-msgstr "Ẩn thiết bị đầu cuối được gắn đế khi bạn nhấp đi."
+msgstr "Ẩn terminal đã gắn vào cạnh màn hình khi bạn nhấp ra ngoài."
 
 #: locale/tmp-html/tabby-plugin-manager/src/components/pluginsSettingsTab.component.html:26
 msgid "Homepage"
@@ -1077,7 +1077,7 @@ msgstr "Biểu tượng"
 
 #: locale/tmp-html/tabby-settings/src/components/windowSettingsTab.component.html:145
 msgid "id.tab-width.dynamic"
-msgstr "id.tab-width.dynamic"
+msgstr "Tự động"
 
 #: locale/tmp-html/tabby-settings/src/components/profilesSettingsTab.component.html:76
 msgid "If disabled, only custom profiles will show up in the profile selector"
@@ -1136,7 +1136,7 @@ msgstr "Cú pháp không hợp lệ"
 #: locale/tmp-html/tabby-ssh/src/components/sshProfileSettings.component.html:16
 #: locale/tmp-html/tabby-ssh/src/components/sshProfileSettings.component.html:43
 msgid "Jump host"
-msgstr "Chuyển máy chủ"
+msgstr "Máy chủ trung gian"
 
 #: tabby-terminal/src/hotkeys.ts:34
 msgid "Jump to next word"
@@ -1164,7 +1164,7 @@ msgstr "Khoảng thời gian duy trì sự sống (Mili giây)"
 
 #: locale/tmp-html/tabby-settings/src/components/windowSettingsTab.component.html:98
 msgid "Keep docked terminal always on top"
-msgstr "Giữ thiết bị đầu cuối được gắn đế luôn ở trên cùng"
+msgstr "Luôn giữ terminal đã gắn vào cạnh màn hình ở trên cùng"
 
 #: locale/tmp-html/tabby-ssh/src/components/sshProfileSettings.component.html:86
 msgid "Key"
@@ -1255,7 +1255,7 @@ msgstr "Tiếng vang cục bộ"
 
 #: tabby-local/src/profiles.ts:12
 msgid "Local terminal"
-msgstr "Nhà ga địa phương"
+msgstr "Terminal cục bộ"
 
 #: locale/tmp-html/tabby-serial/src/components/serialProfileSettings.component.html:86
 #: locale/tmp-html/tabby-ssh/src/components/sshProfileSettings.component.html:221
@@ -1372,7 +1372,7 @@ msgstr "Tab mới: {profile}"
 
 #: tabby-local/src/buttonProvider.ts:20 tabby-local/src/tabContextMenu.ts:27
 msgid "New terminal"
-msgstr "Nhà ga mới"
+msgstr "Mở terminal mới"
 
 #: tabby-electron/src/hotkeys.ts:10
 msgid "New window"
@@ -1384,7 +1384,7 @@ msgstr "Cửa sổ mới"
 
 #: tabby-local/src/tabContextMenu.ts:37
 msgid "New with profile"
-msgstr "Mới có hồ sơ"
+msgstr "Mở tab mới bằng hồ sơ"
 
 #: tabby-core/src/hotkeys.ts:40
 msgid "Next tab"
@@ -1779,7 +1779,7 @@ msgstr "Khởi động lại phiên Telnet hiện tại"
 
 #: tabby-core/src/hotkeys.ts:64
 msgid "Restart tab"
-msgstr "Tab khởi động lại"
+msgstr "Khởi động lại tab"
 
 #: locale/tmp-html/tabby-settings/src/components/settingsTab.component.html:140
 msgid "Restart the app to apply changes"
@@ -1795,7 +1795,7 @@ msgstr "Khôi phục cài đặt về mặc định kế thừa?"
 
 #: locale/tmp-html/tabby-terminal/src/components/terminalSettingsTab.component.html:159
 msgid "Restore terminal tabs on app start"
-msgstr "Khôi phục các tab đầu cuối khi bắt đầu ứng dụng"
+msgstr "Khôi phục các tab terminal khi khởi động ứng dụng"
 
 #: locale/tmp-html/tabby-ssh/src/components/sshProfileSettings.component.html:147
 msgid "Reuse session for multiple tabs"
@@ -1820,7 +1820,7 @@ msgstr "Chạy với tư cách quản trị viên"
 #: locale/tmp-html/tabby-settings/src/components/editProfileModal.component.html:70
 #: locale/tmp-html/tabby-terminal/src/components/colorSchemeSettingsForMode.component.html:29
 msgid "Save"
-msgstr "Cứu"
+msgstr "Lưu"
 
 #: locale/tmp-html/tabby-ssh/src/components/sshProfileSettings.component.html:101
 msgid "Save a password in the keychain"
@@ -1852,19 +1852,19 @@ msgstr "Cuộn vào đầu vào"
 
 #: tabby-terminal/src/hotkeys.ts:94
 msgid "Scroll terminal one page down"
-msgstr "Cuộn thiết bị đầu cuối xuống một trang"
+msgstr "Cuộn terminal xuống một trang"
 
 #: tabby-terminal/src/hotkeys.ts:90
 msgid "Scroll terminal one page up"
-msgstr "Cuộn thiết bị đầu cuối lên một trang"
+msgstr "Cuộn terminal lên một trang"
 
 #: tabby-terminal/src/hotkeys.ts:98
 msgid "Scroll terminal to bottom"
-msgstr "Cuộn thiết bị đầu cuối xuống dưới cùng"
+msgstr "Cuộn terminal xuống cuối"
 
 #: tabby-terminal/src/hotkeys.ts:86
 msgid "Scroll terminal to top"
-msgstr "Cuộn thiết bị đầu cuối lên trên cùng"
+msgstr "Cuộn terminal lên đầu"
 
 #: locale/tmp-html/tabby-terminal/src/components/terminalSettingsTab.component.html:16
 msgid "Scrollback"
@@ -1872,7 +1872,7 @@ msgstr "Cuộn ngược"
 
 #: locale/tmp-html/tabby-terminal/src/components/terminalSettingsTab.component.html:47
 msgid "Scrolls the terminal to the bottom on user input"
-msgstr "Cuộn thiết bị đầu cuối xuống cuối theo đầu vào của người dùng"
+msgstr "Cuộn terminal xuống cuối khi bạn nhập"
 
 #: tabby-terminal/src/hotkeys.ts:74
 msgid "Search"
@@ -1959,11 +1959,11 @@ msgstr "Đặt Tabby là %COMSPEC%"
 
 #: locale/tmp-html/tabby-settings/src/components/profilesSettingsTab.component.html:69
 msgid "Set to 0 to disable recent profiles"
-msgstr "Đặt thành 0 để tắt các cấu hình gần đây"
+msgstr "Đặt thành 0 để không hiển thị hồ sơ gần đây"
 
 #: locale/tmp-html/tabby-ssh/src/components/sshSettingsTab.component.html:36
 msgid "Sets the SSH agent's named pipe path."
-msgstr "Đặt đường dẫn ống có tên của tác nhân SSH."
+msgstr "Chỉ định đường dẫn named pipe của SSH agent."
 
 #: tabby-settings/src/buttonProvider.ts:28
 #: tabby-settings/src/components/settingsTab.component.ts:57
@@ -1972,7 +1972,7 @@ msgstr "Cài đặt"
 
 #: locale/tmp-html/tabby-local/src/components/shellSettingsTab.component.html:2
 msgid "Shell"
-msgstr "Vỏ bọc"
+msgstr "Shell"
 
 #: tabby-terminal/src/api/baseTerminalTab.component.ts:593
 msgid "Shell does not support current path detection"
@@ -1980,7 +1980,7 @@ msgstr "Shell không hỗ trợ phát hiện đường dẫn hiện tại"
 
 #: locale/tmp-html/tabby-settings/src/components/settingsTab.component.html:59
 msgid "Shell integration"
-msgstr "Tích hợp vỏ"
+msgstr "Tích hợp shell"
 
 #: locale/tmp-html/tabby-settings/src/components/profilesSettingsTab.component.html:50
 #: locale/tmp-html/tabby-settings/src/components/vaultSettingsTab.component.html:25
@@ -1989,7 +1989,7 @@ msgstr "Trình diễn"
 
 #: tabby-core/src/hotkeys.ts:275
 msgid "Show {type} profile selector"
-msgstr "Hiển thị bộ chọn cấu hình {type}"
+msgstr "Hiển thị bộ chọn hồ sơ {type}"
 
 #: locale/tmp-html/tabby-terminal/src/components/terminalSettingsTab.component.html:117
 msgid "Show a confirmation box when pasting multiple lines"
@@ -1997,7 +1997,7 @@ msgstr "Hiển thị hộp xác nhận khi dán nhiều dòng"
 
 #: locale/tmp-html/tabby-settings/src/components/profilesSettingsTab.component.html:75
 msgid "Show built-in profiles in selector"
-msgstr "Hiển thị cấu hình tích hợp trong bộ chọn"
+msgstr "Hiển thị hồ sơ tích hợp sẵn trong bộ chọn"
 
 #: tabby-core/src/hotkeys.ts:12
 msgid "Show command selector"
@@ -2072,7 +2072,7 @@ msgstr "Đưa cửa sổ sang một bên của màn hình"
 #: locale/tmp-html/tabby-ssh/src/components/sshPortForwardingConfig.component.html:9
 #: locale/tmp-html/tabby-ssh/src/components/sshProfileSettings.component.html:20
 msgid "SOCKS proxy"
-msgstr "proxy VỚ"
+msgstr "Proxy SOCKS"
 
 #: locale/tmp-html/tabby-ssh/src/components/sshProfileSettings.component.html:51
 msgid "SOCKS proxy host"
@@ -2175,8 +2175,7 @@ msgstr "Chuyển hồ sơ trong khung hoạt động"
 
 #: locale/tmp-html/tabby-terminal/src/components/terminalSettingsTab.component.html:7
 msgid "Switches terminal frontend implementation (experimental)"
-msgstr ""
-"Chuyển đổi triển khai giao diện người dùng thiết bị đầu cuối (thử nghiệm)"
+msgstr "Thay đổi cách terminal hiển thị nội dung (thử nghiệm)"
 
 #: locale/tmp-html/tabby-settings/src/components/configSyncSettingsTab.component.html:4
 msgid "Sync"
@@ -2213,7 +2212,7 @@ msgstr "Đồng bộ cài đặt cửa sổ"
 #: tabby-core/src/hotkeys.ts:84 tabby-core/src/hotkeys.ts:88
 #: tabby-core/src/hotkeys.ts:92 tabby-core/src/hotkeys.ts:96
 msgid "Tab {number}"
-msgstr "Thẻ {number}"
+msgstr "Tab {number}"
 
 #: tabby-core/src/tabContextMenu.ts:223
 msgid "Tab activity"
@@ -2250,19 +2249,19 @@ msgstr "Phiên Telnet"
 #: tabby-terminal/src/api/baseTerminalTab.component.ts:210
 #: tabby-terminal/src/settings.ts:43
 msgid "Terminal"
-msgstr "Phần cuối"
+msgstr "Terminal"
 
 #: locale/tmp-html/tabby-terminal/src/components/appearanceSettingsTab.component.html:40
 msgid "Terminal background"
-msgstr "Nền thiết bị đầu cuối"
+msgstr "Nền terminal"
 
 #: locale/tmp-html/tabby-terminal/src/components/terminalSettingsTab.component.html:133
 msgid "Terminal bell"
-msgstr "Chuông nhà ga"
+msgstr "Chuông terminal"
 
 #: locale/tmp-html/tabby-settings/src/components/profilesSettingsTab.component.html:82
 msgid "Terminal identification"
-msgstr "Nhận dạng thiết bị đầu cuối"
+msgstr "Định danh terminal"
 
 #: locale/tmp-html/tabby-core/src/components/welcomeTab.component.html:7
 msgid "Thank you for downloading Tabby!"
@@ -2286,8 +2285,7 @@ msgstr "Có mật khẩu đã lưu cho kết nối này"
 
 #: locale/tmp-html/tabby-settings/src/components/profilesSettingsTab.component.html:102
 msgid "These apply to all profiles of a given type"
-msgstr ""
-"Những điều này áp dụng cho tất cả các cấu hình thuộc một loại nhất định"
+msgstr "Áp dụng cho tất cả hồ sơ cùng loại"
 
 #: locale/tmp-html/tabby-settings/src/components/editProfileGroupModal.component.html:17
 msgid "These apply to all profiles of a given type in this group"
@@ -2340,8 +2338,8 @@ msgid ""
 "Flatten pasted text into a single line for terminals that do not support "
 "multiline paste"
 msgstr ""
-"Làm phẳng văn bản đã dán thành một dòng duy nhất cho các thiết bị đầu cuối "
-"không hỗ trợ dán nhiều dòng"
+"Gộp văn bản đã dán thành một dòng cho các terminal không hỗ trợ dán nhiều "
+"dòng"
 
 #: tabby-core/src/services/config.service.ts:428
 msgid "Try again"
@@ -2563,13 +2561,11 @@ msgstr "Phát hiện thư mục làm việc"
 
 #: locale/tmp-html/tabby-terminal/src/components/terminalSettingsTab.component.html:145
 msgid "WSL terminal bell can only be muted via Volume Mixer"
-msgstr ""
-"Chuông thiết bị đầu cuối WSL chỉ có thể được tắt tiếng thông qua Bộ trộn âm "
-"lượng"
+msgstr "Chỉ có thể tắt tiếng chuông terminal WSL trong Bộ trộn âm lượng"
 
 #: locale/tmp-html/tabby-local/src/components/shellSettingsTab.component.html:14
 msgid "WSL terminal only supports TrueColor with ConPTY"
-msgstr "Thiết bị đầu cuối WSL chỉ hỗ trợ TrueColor với ConPTY"
+msgstr "Terminal WSL chỉ hỗ trợ TrueColor khi dùng ConPTY"
 
 #: locale/tmp-html/tabby-ssh/src/components/sshProfileSettings.component.html:128
 msgid "X11 forwarding"
